@@ -41,7 +41,7 @@ export default function Portfolio() {
                             mr-2">
               Technologies used in this project:
             </div>
-            MySQL, Laravel, React, Tailwind and more...
+            MySQL, Laravel, React, TypeScript and more...
           </div>
         </div>
 
