@@ -12,7 +12,8 @@ export default function Home() {
                       justify-center">
         <div className="md:flex mt-14 mx-auto
                         items-center">
-          <div className="flex items-center justify-center w-50">
+          <div className="flex items-center justify-center
+                          mx-auto w-50">
             <ImageLoader  src={`${import.meta.env.BASE_URL}img/circulo_cv.png`}
                           alt="Diego Hernández"/>
           </div>
