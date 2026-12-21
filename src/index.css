@@ -12,6 +12,12 @@
     /*text-amber-100*/
 }
 
+.border-light{
+    @apply
+    border-mist-200
+    /*text-amber-100*/
+}
+
                     /* LIGHT */
 /*************************************************************/
                     /* MIDTONE */
