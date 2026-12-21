@@ -20,7 +20,7 @@ export default function Portfolio() {
 
         <div className="md:w-8/12 px-2 text-justify
                         flex flex-col gap-6
-                        mx-auto mt-6"
+                        mx-auto my-6"
         >
           <p>
             I have been taking English classes with my teacher Daniel since 2025. From the beginning 
@@ -44,6 +44,16 @@ export default function Portfolio() {
             MySQL, Laravel, React, TypeScript and more...
           </div>
         </div>
+
+
+      {/* Image galery */}
+        <div className="border h-55 md:w-8/12 px-2 mx-auto">
+          <h2 className="text-center font-bold">A look inside:</h2>
+
+          <img src="" alt="" />
+
+        </div>
+
 
 
 
