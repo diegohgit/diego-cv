@@ -49,7 +49,7 @@ export default function Home() {
                         min-h-1/2">
 
         {/* About Me */}
-          <div className="md:w-8/12 pb-10 md:pb-0 ">
+          <div className="md:w-8/12 mb-10 mt-5 md:pb-0">
             <div className="w-full md:w-10/12 px-2
                             md:mx-auto text-xl text-center">
 
@@ -65,15 +65,18 @@ export default function Home() {
               <p>
                 I enjoy learning new things, but I also like to share my knowledge and help others
                 when its needed.
+              </p><br />
+              <p>
+                I'm currently based in Nuevo León, but I'm open to relocating anywhere.
               </p>
             </div>
           </div>
 
           {/* Contact Info */}
-          <div className="w-[310px] mx-auto">
+          <div className="w-[320px] mx-auto border-2 border-light mb-10 md:mb-0">
 
             <SectionTitle title="GENERAL INFO" />
-            <div className="*:flex *:gap-2 *:mt-3">
+            <div className="*:flex *:gap-2 *:mt-3 p-2">
               <div>
                 {/*Mail icon*/}
                 <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" strokeWidth={1.5} stroke="currentColor" className="size-6">
@@ -93,7 +96,11 @@ export default function Home() {
                   <path strokeLinecap="round" strokeLinejoin="round" d="M15 10.5a3 3 0 1 1-6 0 3 3 0 0 1 6 0Z" />
                   <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1 1 15 0Z" />
                 </svg>
-                <span>Guadalupe, Nuevo León, Mexico</span>
+                <div>
+
+                  <span>Guadalupe, Nuevo León, Mexico</span><br />
+                  <span>(Open to relocation)</span>
+                </div>
               </div>
 
               <div>
