@@ -1,6 +1,6 @@
 
 
-export default function SectionTitle({title}) {
+export default function SectionTitle({title}:{title:string}) {
 
   return (
     <>
