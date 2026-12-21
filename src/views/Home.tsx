@@ -43,9 +43,10 @@ export default function Home() {
 
     {/* BOTTOM */}
       <div className="relative z-10 bg-dark 
-                      pb-14 pt-8 md:pt-0
+                      min-h-1/2 md:pt-0 flex
                       shadow-[0_-6px_6px_0_rgba(0,0,0,0.3)]">
-        <div className="md:flex text-light">
+        <div className="md:flex items-center text-light
+                        min-h-1/2">
 
         {/* About Me */}
           <div className="md:w-8/12 pb-10 md:pb-0 ">
