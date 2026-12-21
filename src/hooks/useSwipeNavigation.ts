@@ -8,12 +8,12 @@ export default function useSwipeNavigation(threshold = 70) {
 
   const navigate   = useNavigate();
   const location   = useLocation();
-  const touchStart = useRef(null);
+  const touchStart = useRef<{ x: number; y: number } | null>(null);
 
 
 
   //Get coordinates of the first touch.
-  const onTouchStart = useCallback((event) => {
+  const onTouchStart:React.TouchEventHandler<HTMLDivElement> = useCallback((event)  => {
 
     //Get coordinates of the first touch.
     const touch = event.touches[0];
@@ -29,7 +29,7 @@ export default function useSwipeNavigation(threshold = 70) {
 
   //Calculate if touch was made to left or right and navigate.
   const onTouchEnd = useCallback(
-    (event) => {
+    (event: React.TouchEvent<HTMLDivElement>) => {
       if (!touchStart.current) return;
 
       const start = touchStart.current;
