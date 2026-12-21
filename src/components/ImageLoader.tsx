@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 
-export default function ImageLoader({src, alt}) {
+export default function ImageLoader({src, alt}:{src:string; alt:string;}) {
   const [loaded, setLoaded] = useState(false);
 
   return (
