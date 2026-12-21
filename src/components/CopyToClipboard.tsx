@@ -1,7 +1,7 @@
 import { useState } from "react";
 
 
-function CopyToClipboard({text}){
+function CopyToClipboard({text}:{text:string}){
   const [copied, setCopied] = useState(false);
 
   const handleCopy = async() => {
