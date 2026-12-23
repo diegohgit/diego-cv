@@ -46,16 +46,6 @@ export default function Portfolio() {
         </div>
 
 
-      {/* Image galery */}
-        <div className="border h-55 md:w-8/12 px-2 mx-auto">
-          <h2 className="text-center font-bold">A look inside:</h2>
-
-          <img src="" alt="" />
-
-        </div>
-
-
-
 
       {/* Try the demo */}
         <div className="w-fit mt-15 mx-auto
